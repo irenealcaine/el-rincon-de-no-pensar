@@ -249,7 +249,7 @@ const Wordle = () => {
           </div>
         </div>
 
-        <div className="mt-6 flex flex-col gap-1.5">
+        <div className="mx-auto mt-6 flex w-full max-w-md flex-col gap-1.5">
           {KEYBOARD_ROWS.map((row, rowIndex) => (
             <div
               key={rowIndex}
@@ -262,7 +262,7 @@ const Wordle = () => {
                       key={key}
                       onClick={submitGuess}
                       aria-label="Enviar intento"
-                      className="flex h-12 items-center justify-center rounded-lg bg-blue-200 px-2 text-xs font-black text-blue-900 transition hover:bg-blue-300 active:scale-95"
+                      className="flex h-12 flex-[1.5] items-center justify-center rounded-lg bg-blue-200 px-2 text-xs font-black text-blue-900 transition hover:bg-blue-300 active:scale-95"
                     >
                       <FiCornerDownLeft />
                     </button>
@@ -276,7 +276,7 @@ const Wordle = () => {
                         setCurrentGuess((g) => g.slice(0, -1))
                       }
                       aria-label="Borrar letra"
-                      className="flex h-12 items-center justify-center rounded-lg bg-blue-200 px-2 text-xs font-black text-blue-900 transition hover:bg-blue-300 active:scale-95"
+                      className="flex h-12 flex-[1.5] items-center justify-center rounded-lg bg-blue-200 px-2 text-xs font-black text-blue-900 transition hover:bg-blue-300 active:scale-95"
                     >
                       <FiDelete />
                     </button>
@@ -290,7 +290,7 @@ const Wordle = () => {
                         g.length < WORD_LENGTH ? g + key : g
                       )
                     }
-                    className={`flex h-12 w-9 items-center justify-center rounded-lg text-sm font-black transition active:scale-95 md:w-10 ${keyClass(
+                    className={`flex h-12 min-w-0 flex-1 max-w-10 items-center justify-center rounded-lg text-sm font-black transition active:scale-95 ${keyClass(
                       key
                     )} ${
                       letterStates[key]

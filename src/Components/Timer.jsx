@@ -112,7 +112,7 @@ const Timer = () => {
         <div className="relative mt-6">
           <svg
             viewBox="0 0 280 280"
-            className="w-64 h-64 md:w-72 md:h-72 -rotate-90"
+            className="w-56 h-56 sm:w-64 sm:h-64 md:w-72 md:h-72 -rotate-90"
           >
             <circle
               cx="140"

@@ -113,7 +113,7 @@ const ExerciseTable = () => {
                         key={dia}
                         className={`p-3 ${
                           descanso ? "bg-blue-50/70" : "bg-white"
-                        }`}
+                        } ${index === dias.length - 1 ? "col-span-3 sm:col-span-1" : ""}`}
                       >
                         <p className="font-bold text-sm text-blue-900">
                           {dia}

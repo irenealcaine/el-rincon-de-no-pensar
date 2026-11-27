@@ -57,7 +57,7 @@ const Watch = () => {
   return (
     <section className="max-w-2xl mx-auto bg-white rounded-3xl shadow-lg p-6 md:p-10">
       <div className="flex flex-col items-center">
-        <div className="relative w-64 h-64 md:w-72 md:h-72">
+        <div className="relative w-56 h-56 sm:w-64 sm:h-64 md:w-72 md:h-72">
           <div className="absolute inset-0 rounded-full bg-gradient-to-b from-white to-blue-100 border-8 border-blue-900 shadow-inner" />
 
           {tickHours.map((hour) => (
